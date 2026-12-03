@@ -68,6 +68,7 @@ You've probably seen the "I use Arch (btw)" jokes online more times than you can
 One particular example of elitism I hate is with DWM. For those who aren't aware, DWM is a tiling window manager that is known for being configured by directly editing its source code. To be clear, I don't hate DWM. In fact, I think it's a cool concept to design a WM around editing its source code. But what I hate about it is this specific statement on their homepage: "Because dwm is customized through editing its source code, it's pointless to make binary packages of it. This keeps its userbase small and elitist. No novices asking stupid questions."
 <img width="790" height="67" alt="image" src="https://github.com/user-attachments/assets/8eb64129-827e-4123-8b4a-c0098d8aff8f" />
 `https://dwm.suckless.org/`
+
 > Screenshot of the official dwm homepage, showing the statement discussed above.
 
 The first time I read this, I thought to myself, "Why mention this on your homepage?" Maybe it's just me, but a homepage that suggests that novices don't belong here still bothers me. Sure, some beginners might have questions that look dumb to more experienced Linux users, and that's natural. Honestly, I'd have been one of those novices asking "stupid" questions.
