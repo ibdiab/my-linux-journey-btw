@@ -5,7 +5,10 @@ No distro is best for everyone; pick what works for you
 
 ## 2. Intro
 I decided to document my Linux journey to look back on, and I thought putting it on GitHub might help newcomers. Please note that these are my own thoughts and opinions; you are allowed to disagree, just keep it friendly :)
-If you have any questions, concerns, or are simply curious, feel free to open a GitHub discussion, and I'll get back to you as soon as I can! For your information, I'm approaching my first year of daily driving Linux. I'm no expert by any means, but I have learned a lot about what I want from my system. I'll keep this up to date as I continue daily driving so we can all experience this adventure together!
+
+If you have any questions, concerns, or are simply curious, feel free to open a GitHub discussion, and I'll get back to you as soon as I can! 
+
+For your information, I'm approaching my first year of daily driving Linux. I'm no expert by any means, but I have learned a lot about what I want from my system. I'll keep this up to date as I continue daily driving so we can all experience this adventure together!
 
 Last Updated: Dec 2, 2026
 
@@ -21,7 +24,9 @@ Despite preferring Linux over Windows as a whole, there are still some things ab
 ## 4. Where I started
 My first Linux experiences actually go way back to roughly fall 2021. I had set up an Ubuntu VM in VirtualBox at the time for me to tinker with. At the time, I really knew nothing about Linux besides the penguin icon and the iconic "I use Arch (btw)" memes. Over time, I used a few more Linux VMs before using Linux extensively in my college courses by doing tasks like service management, file filtering, networking, firewall management, setting up LAMP stacks, programming, etc. This gave me a lot of experience I never had at the time. As such, I thought I had it in the bag when I decided to start daily driving Linux at the start of 2026. Little did I know, this would be the end of me for the first 11 months of my Linux adventure.
 
-You might be wondering... What distro did I start with? I picked... Pop!_OS. At the time, I wanted an easy transition into Linux; I sought good hardware compatibility and driver support over everything else. I saw Pop!_OS had an NVIDIA ISO with all the drivers ready to go, as my laptop had an NVIDIA GPU. Given I was also very familiar with Debian- and Ubuntu-based distros, and Pop!_OS is based on Ubuntu, I thought it would be a good choice.
+You might be wondering... What distro did I start with? 
+
+I picked... Pop!_OS. At the time, I wanted an easy transition into Linux; I sought good hardware compatibility and driver support over everything else. I saw Pop!_OS had an NVIDIA ISO with all the drivers ready to go, as my laptop had an NVIDIA GPU. Given I was also very familiar with Debian- and Ubuntu-based distros, and Pop!_OS is based on Ubuntu, I thought it would be a good choice.
 
 ### Initial Experiences (Jan 2026 - Feb 2026)
 The COSMIC desktop was really nice, and I see a lot of potential in it being a great desktop environment, but at the time it didn't suit my requirements. Why? I installed it not too long after COSMIC's first stable release dropped, and as such, it was not stable for me when I first used it. It felt unfinished, and from what I remember, basic features I heavily relied on, like Night Light, HDR, etc., were missing. As such, you'd expect me to have switched to a more reliable distro like Linux Mint, like a regular person? Well, not really. I installed KDE on top of it and removed every trace of COSMIC from the system. The experience was shockingly smoother than I expected, but something felt off about it. I can't recall what happened, unfortunately, and as such I had moved on to other distros.
