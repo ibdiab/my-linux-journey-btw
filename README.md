@@ -6,7 +6,7 @@ No distro is best for everyone; pick what works for you
 ## 2. Intro
 I decided to document my Linux journey to look back on, and I thought putting it on GitHub might help newcomers. Please note that these are my own thoughts and opinions; you are allowed to disagree, just keep it friendly :)
 
-If you have any questions, concerns, or are simply curious, feel free to open a GitHub discussion, and I'll get back to you as soon as I can! 
+If you have any questions, concerns, or are simply curious, feel free to type away in the Q&A discussions, and I'll get back to you as soon as I can! 
 
 For your information, I'm approaching my first year of daily driving Linux. I'm no expert by any means, but I have learned a lot about what I want from my system. I'll keep this up to date as I continue daily driving so we can all experience this adventure together!
 
